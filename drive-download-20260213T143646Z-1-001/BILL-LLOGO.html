@@ -1,0 +1,627 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8" />
+<title>Invoice BILL-LLOGO</title>
+
+<style>
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system;
+  background:#b5ccb5;
+  margin:0;
+  color:#1f2937;
+}
+
+.container {
+  max-width:1100px;
+  margin:40px auto;
+  background:white;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.brand-header {
+  background:#557561;
+  color:white;
+  padding:30px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.brand-header img {
+  height:42px;
+}
+
+.content {
+  padding:40px;
+}
+
+.fiscal-grid {
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:60px;
+  margin-bottom:50px;
+  font-size:14px;
+}
+
+.fiscal-box h3 {
+  margin-bottom:8px;
+  font-size:14px;
+  text-transform:uppercase;
+  letter-spacing:1px;
+  color:#557561;
+}
+
+.invoice-meta {
+  margin-bottom:40px;
+  font-size:14px;
+}
+
+.summary-grid {
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:20px;
+  margin-bottom:60px;
+}
+
+.card {
+  background:#f3f4f6;
+  padding:20px;
+  border-radius:10px;
+}
+
+.card.total {
+  background:#557561;
+  color:white;
+}
+
+.card .label {
+  font-size:13px;
+  opacity:0.7;
+}
+
+.card .value {
+  font-size:22px;
+  font-weight:700;
+  margin-top:5px;
+}
+
+.section-title {
+  font-size:20px;
+  font-weight:600;
+  margin-bottom:20px;
+  border-bottom:2px solid #557561;
+  padding-bottom:6px;
+  color:#557561;
+}
+
+.order-block {
+  border:1px solid #e5e7eb;
+  border-left:5px solid #557561;
+  padding:20px;
+  border-radius:8px;
+  margin-bottom:25px;
+  background:#fafafa;
+}
+
+.order-title {
+  font-size:14px;
+  font-weight:600;
+  margin-bottom:10px;
+  color:#557561;
+}
+
+table {
+  width:100%;
+  border-collapse:collapse;
+  font-size:14px;
+}
+
+th, td {
+  padding:8px 10px;
+  border-bottom:1px solid #e5e7eb;
+}
+
+th {
+  background:#f3f4f6;
+  font-size:12px;
+  text-transform:uppercase;
+  color:#6b7280;
+}
+
+td.right { text-align:right; }
+
+.page-break {
+  page-break-after:always;
+}
+
+@media print {
+  body { background:white; }
+  .container { box-shadow:none; margin:0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- HEADER -->
+  <div class="brand-header">
+    <img src="https://www.dashndry.co/_next/static/media/dd-logo-white.ebefb88a.svg" />
+    <div>
+      <div><strong>Invoice</strong></div>
+      <div>Invoice ID: BILL-LLOGO</div>
+      <div>Date: 13/2/2026</div>
+    </div>
+  </div>
+
+  <div class="content">
+
+    <!-- FISCAL DETAILS SIDE BY SIDE -->
+    <div class="fiscal-grid">
+
+      <!-- FROM (YOU) -->
+      <div class="fiscal-box">
+        <h3>From</h3>
+        <strong>Dashndry S.L.</strong><br/>
+        C/ Consell de Cent 122<br/>
+        08013 Barcelona, España<br/>
+        CIF: Y4795940V<br/>
+        dashndry@gmail.com
+      </div>
+
+      <!-- TO (CLIENT) -->
+      <div class="fiscal-box">
+        <h3>Bill To</h3>
+        <strong>2013 Llogo SA</strong><br/>
+        Carrer de Bailèn, 165, 4 1, 08037 Barcelona<br/>
+        NIF: A66191719<br/>
+        
+      </div>
+
+    </div>
+
+    <!-- SUMMARY -->
+    <div class="summary-grid">
+      <div class="card">
+        <div class="label">Subtotal</div>
+        <div class="value">470,17 €</div>
+      </div>
+
+      <div class="card">
+        <div class="label">IVA (21%)</div>
+        <div class="value">98,74 €</div>
+      </div>
+
+      <div class="card total">
+        <div class="label">Total</div>
+        <div class="value">568,91 €</div>
+      </div>
+    </div>
+
+    <!-- PROPERTIES -->
+    
+      <div class="page-break" style="margin-bottom:60px;">
+
+        <div class="section-title">Calle Entensa 61</div>
+
+        
+          <div class="order-block">
+            <div class="order-title">
+              Order Date: 17/1/2026
+            </div>
+
+            <table>
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th class="right">Qty</th>
+                  <th class="right">Unit €</th>
+                  <th class="right">Total €</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Weight (in Kg)</td>
+                    <td class="right">20.9</td>
+                    <td class="right">2,50 €</td>
+                    <td class="right"><strong>52,25 €</strong></td>
+                  </tr>
+                
+                  <tr>
+                    <td>Mantas - LG</td>
+                    <td class="right">1</td>
+                    <td class="right">8,00 €</td>
+                    <td class="right"><strong>8,00 €</strong></td>
+                  </tr>
+                
+              </tbody>
+            </table>
+          </div>
+        
+          <div class="order-block">
+            <div class="order-title">
+              Order Date: 24/1/2026
+            </div>
+
+            <table>
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th class="right">Qty</th>
+                  <th class="right">Unit €</th>
+                  <th class="right">Total €</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Weight (in Kg)</td>
+                    <td class="right">30</td>
+                    <td class="right">2,50 €</td>
+                    <td class="right"><strong>75,00 €</strong></td>
+                  </tr>
+                
+              </tbody>
+            </table>
+          </div>
+        
+          <div class="order-block">
+            <div class="order-title">
+              Order Date: 1/2/2026
+            </div>
+
+            <table>
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th class="right">Qty</th>
+                  <th class="right">Unit €</th>
+                  <th class="right">Total €</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Weight (in Kg)</td>
+                    <td class="right">21.3</td>
+                    <td class="right">2,50 €</td>
+                    <td class="right"><strong>53,25 €</strong></td>
+                  </tr>
+                
+                  <tr>
+                    <td>Nordico - SM</td>
+                    <td class="right">4</td>
+                    <td class="right">12,00 €</td>
+                    <td class="right"><strong>48,00 €</strong></td>
+                  </tr>
+                
+              </tbody>
+            </table>
+          </div>
+        
+
+      </div>
+    
+      <div class="page-break" style="margin-bottom:60px;">
+
+        <div class="section-title">Av. Madrid 182, 2-2</div>
+
+        
+          <div class="order-block">
+            <div class="order-title">
+              Order Date: 17/1/2026
+            </div>
+
+            <table>
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th class="right">Qty</th>
+                  <th class="right">Unit €</th>
+                  <th class="right">Total €</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Weight (in Kg)</td>
+                    <td class="right">5.53</td>
+                    <td class="right">2,50 €</td>
+                    <td class="right"><strong>13,83 €</strong></td>
+                  </tr>
+                
+              </tbody>
+            </table>
+          </div>
+        
+
+      </div>
+    
+      <div class="page-break" style="margin-bottom:60px;">
+
+        <div class="section-title">Avenida Diagonal 306-308, Escalera 5, 1º-C</div>
+
+        
+          <div class="order-block">
+            <div class="order-title">
+              Order Date: 18/1/2026
+            </div>
+
+            <table>
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th class="right">Qty</th>
+                  <th class="right">Unit €</th>
+                  <th class="right">Total €</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Weight (in Kg)</td>
+                    <td class="right">4.56</td>
+                    <td class="right">2,50 €</td>
+                    <td class="right"><strong>11,40 €</strong></td>
+                  </tr>
+                
+              </tbody>
+            </table>
+          </div>
+        
+
+      </div>
+    
+      <div class="page-break" style="margin-bottom:60px;">
+
+        <div class="section-title">Calle Mercè 25, Principal, Puerta única</div>
+
+        
+          <div class="order-block">
+            <div class="order-title">
+              Order Date: 19/1/2026
+            </div>
+
+            <table>
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th class="right">Qty</th>
+                  <th class="right">Unit €</th>
+                  <th class="right">Total €</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Weight (in Kg)</td>
+                    <td class="right">16.05</td>
+                    <td class="right">2,50 €</td>
+                    <td class="right"><strong>40,13 €</strong></td>
+                  </tr>
+                
+              </tbody>
+            </table>
+          </div>
+        
+
+      </div>
+    
+      <div class="page-break" style="margin-bottom:60px;">
+
+        <div class="section-title">Calle Sitges 3, Planta 2</div>
+
+        
+          <div class="order-block">
+            <div class="order-title">
+              Order Date: 20/1/2026
+            </div>
+
+            <table>
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th class="right">Qty</th>
+                  <th class="right">Unit €</th>
+                  <th class="right">Total €</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Nordico - SM</td>
+                    <td class="right">1</td>
+                    <td class="right">12,00 €</td>
+                    <td class="right"><strong>12,00 €</strong></td>
+                  </tr>
+                
+                  <tr>
+                    <td>Almohadas</td>
+                    <td class="right">2</td>
+                    <td class="right">5,00 €</td>
+                    <td class="right"><strong>10,00 €</strong></td>
+                  </tr>
+                
+              </tbody>
+            </table>
+          </div>
+        
+
+      </div>
+    
+      <div class="page-break" style="margin-bottom:60px;">
+
+        <div class="section-title">Plaza de Sants 7, 12º-1ª</div>
+
+        
+          <div class="order-block">
+            <div class="order-title">
+              Order Date: 20/1/2026
+            </div>
+
+            <table>
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th class="right">Qty</th>
+                  <th class="right">Unit €</th>
+                  <th class="right">Total €</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Weight (in Kg)</td>
+                    <td class="right">10.58</td>
+                    <td class="right">2,50 €</td>
+                    <td class="right"><strong>26,45 €</strong></td>
+                  </tr>
+                
+              </tbody>
+            </table>
+          </div>
+        
+
+      </div>
+    
+      <div class="page-break" style="margin-bottom:60px;">
+
+        <div class="section-title">Carrer verdaguer i callis 5 - 2do 2da</div>
+
+        
+          <div class="order-block">
+            <div class="order-title">
+              Order Date: 20/1/2026
+            </div>
+
+            <table>
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th class="right">Qty</th>
+                  <th class="right">Unit €</th>
+                  <th class="right">Total €</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Weight (in Kg)</td>
+                    <td class="right">15.84</td>
+                    <td class="right">2,50 €</td>
+                    <td class="right"><strong>39,60 €</strong></td>
+                  </tr>
+                
+              </tbody>
+            </table>
+          </div>
+        
+
+      </div>
+    
+      <div class="page-break" style="margin-bottom:60px;">
+
+        <div class="section-title">Gran Via 598, 2-2</div>
+
+        
+          <div class="order-block">
+            <div class="order-title">
+              Order Date: 2/2/2026
+            </div>
+
+            <table>
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th class="right">Qty</th>
+                  <th class="right">Unit €</th>
+                  <th class="right">Total €</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Weight (in Kg)</td>
+                    <td class="right">14.3</td>
+                    <td class="right">2,50 €</td>
+                    <td class="right"><strong>35,75 €</strong></td>
+                  </tr>
+                
+                  <tr>
+                    <td>Bajeras Plastico</td>
+                    <td class="right">2</td>
+                    <td class="right">4,00 €</td>
+                    <td class="right"><strong>8,00 €</strong></td>
+                  </tr>
+                
+              </tbody>
+            </table>
+          </div>
+        
+          <div class="order-block">
+            <div class="order-title">
+              Order Date: 2/2/2026
+            </div>
+
+            <table>
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th class="right">Qty</th>
+                  <th class="right">Unit €</th>
+                  <th class="right">Total €</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Weight (in Kg)</td>
+                    <td class="right">13.01</td>
+                    <td class="right">2,50 €</td>
+                    <td class="right"><strong>32,53 €</strong></td>
+                  </tr>
+                
+                  <tr>
+                    <td>Bajeras Plastico</td>
+                    <td class="right">1</td>
+                    <td class="right">4,00 €</td>
+                    <td class="right"><strong>4,00 €</strong></td>
+                  </tr>
+                
+              </tbody>
+            </table>
+          </div>
+        
+          <div class="order-block">
+            <div class="order-title">
+              Order Date: 2/2/2026
+            </div>
+
+            <table>
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th class="right">Qty</th>
+                  <th class="right">Unit €</th>
+                  <th class="right">Total €</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+              </tbody>
+            </table>
+          </div>
+        
+
+      </div>
+    
+
+  </div>
+</div>
+
+</body>
+</html>
